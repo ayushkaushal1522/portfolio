@@ -106,6 +106,7 @@ export const Img = styled.img`
 
   @media (max-width: 640px) {
     max-width: 280px;
+    max-height: 400px;
   }
 `;
 
