@@ -301,7 +301,7 @@ export const Bio = {
       description:
         "This chatting application, often referred to as a messaging app, is a digital platform designed to facilitate real-time communication between users. This applications prioritize text-based conversations, and also support multimedia elements like images, videos. Its some Functionalities are User Registration and Profile , One-on-One Messaging , Group Chats , Multimedia Sharing etc .",
       image:
-        "https://assets.materialup.com/uploads/2c557a48-77e8-4ccc-9573-97a2509f3b07/preview.png",
+        "https://images.unsplash.com/photo-1633354931133-27ac1ee5d853?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
       tags: ["React Js", "MongoDb", "Node Js", "Express Js", "Redux","Netlify",
       "Render",
       "Tailwind",
@@ -372,7 +372,7 @@ export const Bio = {
       description:
         "It is a web application designed to assist users in achieving their fitness and wellness goals by providing various features related to exercise, physical activity, and health monitoring .Some of its Functionalities are User Profiles , Exercise Demonstrations , Progress Tracking , Community and Social Features ,Offline Access etc",
       image:
-        "https://net2.com/wp-content/uploads/2020/07/word-image-85.jpeg",
+        "https://cdn.dribbble.com/userupload/43096689/file/original-055da5406d20f8e8c55807b1637f989d.png",
       tags: [ 
       "ReactJS",
       "Redux",
@@ -394,7 +394,7 @@ export const Bio = {
       description:
         "It is a  Spotify clone inspired by the popular music service Spotify. It aims to replicate many of the key features and functionalities that users love about Spotify.Some of its Functionalities are User Registration and Profiles , Music Library , Playlists and Collections , Playback Controls ,Artist Pages ,Recommendations and Discover Weekly ,User Interaction and Notifications etc .",
       image:
-        "https://static.billboard.com/files/media/spotify-phone-logo-2017-billboard-1548-compressed.jpg",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRv2u0n9nE48jBZzUSsxgLyIDQjlsszJUp0sqXMALySGyWuABVnXBdX3dw&s=10",
       tags: ["ReactJS",
       "Redux",
       "NodeJs",
@@ -415,7 +415,7 @@ export const Bio = {
       description:
         "Here we are Predicting diamond prices, like predicting the prices of other commodities or assets, is a complex task influenced by various factors. The pricing of diamonds is determined by several key elements, including the 4 Cs (carat weight, cut, color, and clarity), as well as market demand, economic conditions, and geopolitical factors. It's important to note that predicting financial markets, including commodities like diamonds, is inherently uncertain and subject to various variables .",
       image:
-        "https://th.bing.com/th/id/OIP.qTTqPqra-oyd6-dbkhoG6gHaCs?rs=1&pid=ImgDetMain",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUIdX3F6qNaaG6a9GMWb_HEuiCFN0Ha6W9e0_UeeyTaw&s=10",
       tags: ["Python", "Html" , "CSS", "Supervised Algos","React" ,"Jupyter"],
       category: "machine learning",
       github: "https://github.com/ayushkaushal1522/Diamond_price_pred_full_stack",
